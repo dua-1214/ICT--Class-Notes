@@ -1,0 +1,10 @@
+ICT Class Notes
+
+1. Cloud Computing:
+Cloud computing allows users to access computing services and store data over the internet.
+
+2. Cloud Storage:
+Cloud storage allows users to save their files online instead of storing them only on their devices.
+
+3. Version Control:
+Version control keeps a record of changes made to files and allows users to view previous versions.
